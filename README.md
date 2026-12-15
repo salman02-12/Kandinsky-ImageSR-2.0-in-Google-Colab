@@ -2,7 +2,7 @@
 
 This repository provides a ready-to-use Google Colab notebook for running **Kandinsky-ImageSR-2.0** (`kandinskylab/Kandinsky-ImageSR-2.0`). Enhance sharpness and fine detail at original resolution (`×1`) or upscale photos `×2` and `×4` using 1024-px tiled blending—complete with adjustable creativity controls (`0–8`), automatic CPU offloading for 15 GB T4 GPUs, side-by-side 100% zoom comparisons against a Bicubic baseline, and instant PNG download.
 
-**🎥 Watch the Tutorial:** [How to Use](https://www.youtube.com/watch?v=soon)
+**🎥 Watch the Tutorial:** [How to Use](https://www.youtube.com/watch?v=sQ3Z7cbABVc)
 
 **🚀 Run in Colab:** [Open Google Colab Notebook](https://colab.research.google.com/drive/1WDzjUOqY8JZAbStQFiYfCLRDMoD3mVzr?usp=sharing)
 
